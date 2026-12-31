@@ -9,7 +9,7 @@ const fileMeta = {
     path: "src/about-me.tsx",
     status: "about-me.tsx",
     command: "$ cat src/about-me.tsx",
-    output: "Opened the longer About Me documentation and personal story."
+    output: "Opened background, engineering approach, and certifications."
   },
   experience: {
     path: "src/experience.md",
